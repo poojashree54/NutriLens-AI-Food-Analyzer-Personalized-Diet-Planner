@@ -1,0 +1,7 @@
+{
+  "name": "NutriLens",
+  "description": "AI-powered nutrition assistant using Gemini 3 Pro to analyze food, track calories, and generate personalized meal plans.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
